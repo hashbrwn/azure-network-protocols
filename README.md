@@ -83,6 +83,6 @@ Filtering for <b>DHCP</b>, I ran <code>ipconfig /renew</code> and saw the VM req
 </p>
 <!-- SCREENSHOT TO ADD: Wireshark filtered on tcp.port == 3389 -->
 <p>
-Filtering for RDP (<code>tcp.port == 3389</code>) showed a constant stream of traffic. Remote Desktop is a live video feed of the remote computer, so data flows nonstop, not only when I do something. Finally, I deleted the resource group to clean up and avoid extra Azure charges.
+Filtering for RDP (<code>tcp.port == 3389</code>) showed a constant stream of traffic. Remote Desktop is a live video feed of the remote computer, so data flows nonstop, not only when I do something.
 </p>
 <br />
